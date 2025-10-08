@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StartRight — a bright, beginner-friendly starter kit for small businesses: services, pricing, templates, and guides.">
+  <title>StartRight — Small Business Starter Kit</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container row between">
+      <a class="logo" href="index.html">🚀 StartRight</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    </div>
+    <nav class="nav"><a href="index.html">Home</a>\n      <a href="about.html">About</a>\n      <a href="services.html">Services</a>\n      <a class="active" href="pricing.html">Pricing</a>\n      <a href="portfolio.html">Portfolio</a>\n      <a href="case-studies.html">Case Studies</a>\n      <a href="team.html">Team</a>\n      <a href="testimonials.html">Testimonials</a>\n      <a href="blog.html">Blog</a>\n      <a href="article-brand-basics.html">Brand Basics</a>\n      <a href="article-seo-checklist.html">SEO Checklist</a>\n      <a href="resources.html">Resources</a>\n      <a href="templates.html">Templates</a>\n      <a href="tools.html">Tools</a>\n      <a href="faq.html">FAQ</a>\n      <a href="careers.html">Careers</a>\n      <a href="contact.html">Contact</a>\n      <a href="privacy.html">Privacy</a></nav>
+  </header>
+
+  <main id="main" class="container content">
+
+      <h1>Pricing</h1>
+      <div class="toggle row gap">
+        <label><input id="togglePlan" type="checkbox"> Yearly (save 15%)</label>
+      </div>
+      <div class="grid three" id="plans">
+        <div class="card"><h3>Launch</h3><p class="price" data-month="£399" data-year="£3,999">£399</p><p>Logo + 3-page site</p></div>
+        <div class="card featured"><h3>Grow</h3><p class="price" data-month="£699" data-year="£6,999">£699</p><p>Brand + 6-page site + SEO</p></div>
+        <div class="card"><h3>Scale</h3><p class="price" data-month="£1,200" data-year="£11,500">£1,200</p><p>Custom site + growth plan</p></div>
+      </div>
+      <p class="muted">Need a custom quote? <a href="contact.html">Contact us</a>.</p>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row between wrap">
+      <small>© <span id="year"></span> StartRight • Launch with confidence</small>
+      <form id="newsletterForm" class="newsletter" aria-label="Newsletter signup">
+        <label for="nlEmail" class="sr-only">Email</label>
+        <input id="nlEmail" type="email" placeholder="Join our newsletter">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <button id="toTop" class="to-top" aria-label="Back to top">↑ Top</button>
+    </div>
+  </footer>
+</body>
+</html>
